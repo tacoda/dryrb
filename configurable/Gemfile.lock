@@ -1,0 +1,20 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    concurrent-ruby (1.2.2)
+    dry-configurable (1.1.0)
+      dry-core (~> 1.0, < 2)
+      zeitwerk (~> 2.6)
+    dry-core (1.0.1)
+      concurrent-ruby (~> 1.0)
+      zeitwerk (~> 2.6)
+    zeitwerk (2.6.12)
+
+PLATFORMS
+  arm64-darwin-22
+
+DEPENDENCIES
+  dry-configurable
+
+BUNDLED WITH
+   2.3.3
